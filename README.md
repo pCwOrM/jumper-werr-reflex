@@ -25,7 +25,7 @@ Combining cultural cyber-heritage with bio-mechanical multi-legged agility. Desi
 | :---: | :---: |
 | ![Nazar Concept](media/nazar_concept.jpg) | ![Nazar Simulation](media/nazar_sim.png) |
 
-* **Live Thread:** [https://x.com/pCwOrM/status/2113646229431169146](https://x.com/pCwOrM/status/2113646229431169146)
+* **Live Thread:** [https://x.com/pCwOrM/status/2113646229431169146](https://x.com/pCwOrM/status/2113646229431169146) · **16s 60fps MuJoCo Video:** [https://x.com/pCwOrM/status/2113646232274907392](https://x.com/pCwOrM/status/2113646232274907392)
 
 ---
 
@@ -36,7 +36,7 @@ Engineered for rapid urban debris traversal and reconnaissance. Features lightwe
 | :---: | :---: |
 | ![Akıncı Concept](media/akinci_concept.jpg) | ![Akıncı Simulation](media/akinci_sim.png) |
 
-* **Live Thread:** [https://x.com/pCwOrM/status/2113646523841913266](https://x.com/pCwOrM/status/2113646523841913266)
+* **Live Thread:** [https://x.com/pCwOrM/status/2113646523841913266](https://x.com/pCwOrM/status/2113646523841913266) · **16s 60fps MuJoCo Video:** [https://x.com/pCwOrM/status/2113646526543049103](https://x.com/pCwOrM/status/2113646526543049103)
 
 ---
 
